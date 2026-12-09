@@ -1,0 +1,12 @@
+{
+  "category.quasound": "Quasound",
+  "key.quasound.open_settings": "Open Quasound Menu",
+  "key.quasound.open_layout": "Look and Place (HUD Layout)",
+  "key.quasound.play_pause": "Play / Pause Music",
+  "key.quasound.next_track": "Next Track",
+  "key.quasound.prev_track": "Previous Track",
+  "key.quasound.lyric_sync_faster": "Lyric Sync Faster (-100ms)",
+  "key.quasound.lyric_sync_slower": "Lyric Sync Slower (+100ms)",
+  "screen.quasound.title": "Quasound Settings",
+  "screen.quasound.layout": "Look and Place - Drag to Move, Scroll to Resize"
+}

@@ -1,0 +1,24 @@
+{
+  "schemaVersion": 1,
+  "id": "quasound",
+  "version": "${version}",
+  "name": "Quasound",
+  "description": "Synchronized lyrics, Liquid Glass HUD, Sky effects, Molly companion, and TikTok Live widgets for Fabric.",
+  "authors": [
+    "Quasound"
+  ],
+  "contact": {},
+  "license": "MIT",
+  "environment": "client",
+  "entrypoints": {
+    "client": [
+      "com.quasound.QuasoundClient"
+    ]
+  },
+  "depends": {
+    "fabricloader": ">=0.16.0",
+    "minecraft": "~${minecraft_version}",
+    "java": ">=21",
+    "fabric-api": "*"
+  }
+}
