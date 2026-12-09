@@ -11,7 +11,7 @@ jobs:
         working-directory: quasound
     steps:
       - uses: actions/checkout@v4
-      - uses: actions/setup-java@v4
+      - uses: actions/setup-java@v5
         with:
           distribution: temurin
           java-version: 25
@@ -23,4 +23,4 @@ jobs:
         if: always()
         with:
           name: quasound-jar
-          path: quasound/build/libs/quasound-1.0.0.jar
+          path: quasound/build/libs/*.jar
